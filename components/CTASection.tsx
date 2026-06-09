@@ -76,7 +76,7 @@ export default function CTASection({
               'No Obligation',
               'Reply Within 24 Hours',
               'South Jersey Local',
-              '5.0★ Google Rating',
+              'Free Estimates Available',
             ].map((item) => (
               <span key={item} className="flex items-center gap-2 text-sm text-gray-500">
                 <span className="text-brand-accent font-bold">✓</span>

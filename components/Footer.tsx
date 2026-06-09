@@ -45,7 +45,7 @@ export default function Footer() {
               </div>
             </Link>
             <p className="text-sm leading-relaxed mb-6">
-              South Jersey&apos;s premier remodeling and construction company. Transforming homes
+              Professional remodeling and construction services throughout South Jersey. Transforming homes
               with quality craftsmanship since day one.
             </p>
             <div className="flex gap-3">

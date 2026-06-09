@@ -30,12 +30,7 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-9 text-xs font-medium">
             <div className="hidden sm:flex items-center gap-1.5">
-              <div className="flex gap-0.5">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} size={10} className="fill-white text-white" />
-                ))}
-              </div>
-              <span className="opacity-90">Rated 5.0 on Google · Licensed & Insured in NJ</span>
+              <span className="opacity-90">Licensed & Insured in NJ · Free Estimates Available</span>
             </div>
             <div className="flex items-center gap-4 mx-auto sm:mx-0">
               <span className="sm:hidden opacity-90 text-xs">Licensed &amp; Insured · South Jersey</span>

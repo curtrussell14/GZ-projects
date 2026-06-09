@@ -23,14 +23,14 @@ const marqueeItems = [
   'Kitchen Remodeling', 'Bathroom Renovation', 'Home Additions',
   'Basement Finishing', 'Second-Story Additions', 'In-Law Suites',
   'Custom Tile Work', 'Whole Home Renovation', 'Garage Conversions',
-  'South Jersey\'s Premier Contractor', 'Licensed & Insured',
+  'Quality Remodeling & Construction', 'Licensed & Insured in NJ',
 ]
 
 const stats = [
-  { value: 150, suffix: '+', label: 'Projects Completed', sub: 'across South Jersey' },
-  { value: 8, suffix: '+', label: 'Years in Business', sub: 'serving Camden & Gloucester County' },
-  { value: 100, suffix: '%', label: 'Client Satisfaction', sub: 'based on Google reviews' },
-  { value: 5, suffix: '.0★', label: 'Google Rating', sub: 'from verified homeowners', prefix: '' },
+  { value: 0, suffix: '', label: 'Projects Completed', sub: 'To be updated with verified count' },
+  { value: 0, suffix: '', label: 'Years in Business', sub: 'To be updated with actual years' },
+  { value: 0, suffix: '', label: 'Client Satisfaction', sub: 'Based on verified reviews' },
+  { value: 0, suffix: '', label: 'Google Rating', sub: 'Connect Google Business Profile', prefix: '' },
 ]
 
 const services = [
@@ -186,7 +186,7 @@ export default function HomePage() {
             <div className="animate-hero-1">
               <span className="badge-gold">
                 <span className="accent-dot" />
-                South Jersey&rsquo;s Premier Contractor
+                Quality Remodeling &amp; Construction
               </span>
             </div>
 
@@ -222,15 +222,7 @@ export default function HomePage() {
 
             {/* Trust row */}
             <div className="flex flex-wrap gap-x-8 gap-y-3 animate-hero-5">
-              <div className="flex items-center gap-2">
-                <div className="flex gap-0.5">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} size={14} className="fill-brand-accent text-brand-accent" />
-                  ))}
-                </div>
-                <span className="text-gray-300 text-sm font-medium">5.0 Google</span>
-              </div>
-              {['Licensed & Insured', 'Free Estimates', '150+ Projects'].map((t) => (
+              {['Licensed & Insured in NJ', 'Free Estimates', 'Serving South Jersey'].map((t) => (
                 <div key={t} className="flex items-center gap-2 text-gray-300 text-sm">
                   <CheckCircle size={14} className="text-brand-accent" />
                   {t}
@@ -465,9 +457,9 @@ export default function HomePage() {
                 </div>
                 {/* Floating stat card */}
                 <div className="absolute -bottom-6 -right-4 lg:-right-10 bg-brand-dark text-white rounded-2xl p-5 shadow-dark-lg border border-white/8">
-                  <div className="font-display text-4xl font-bold text-brand-accent">150+</div>
-                  <div className="text-white font-semibold text-sm mt-0.5">Projects Completed</div>
-                  <div className="text-gray-500 text-xs">across South Jersey</div>
+                  <div className="font-display text-4xl font-bold text-brand-accent">NJ</div>
+                  <div className="text-white font-semibold text-sm mt-0.5">Licensed & Insured</div>
+                  <div className="text-gray-500 text-xs">South Jersey</div>
                 </div>
                 {/* Gold accent frame */}
                 <div className="absolute -top-4 -left-4 w-24 h-24 border-l-2 border-t-2 border-brand-accent rounded-tl-2xl opacity-60" />
@@ -587,68 +579,27 @@ export default function HomePage() {
             <div className="text-center mb-14">
               <div className="section-label justify-center">Client Reviews</div>
               <h2 className="font-display text-4xl md:text-5xl font-bold text-brand-dark leading-tight">
-                What South Jersey <span className="italic text-gold-gradient">Homeowners</span> Say
+                Client Reviews <span className="italic text-gold-gradient">Coming Soon</span>
               </h2>
               <div className="gold-divider gold-divider-center mt-5" />
-              <div className="flex items-center justify-center gap-3 mt-6">
-                <div className="flex">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} size={22} className="fill-brand-accent text-brand-accent" />
-                  ))}
-                </div>
-                <div>
-                  <span className="font-display font-bold text-2xl text-brand-dark">5.0</span>
-                  <span className="text-gray-400 text-sm ml-2">average · Google Reviews</span>
-                </div>
-              </div>
             </div>
           </ScrollReveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-7">
-            {reviews.map((review, i) => (
-              <ScrollReveal key={review.name} delay={i * 100} direction="up">
-                <div className="relative bg-white rounded-2xl p-8 border border-gray-100 group hover:border-brand-accent/20 hover:shadow-premium-hover transition-all duration-400"
-                  style={{ boxShadow: '0 2px 8px rgba(0,0,0,0.06), 0 8px 24px rgba(0,0,0,0.08)' }}>
-
-                  {/* Large decorative quote */}
-                  <div className="absolute top-5 right-6 font-display text-8xl font-black text-gray-50 leading-none select-none group-hover:text-brand-accent/5 transition-colors duration-500">
-                    &rdquo;
-                  </div>
-
-                  <div className="relative z-10">
-                    <div className="flex gap-0.5 mb-5">
-                      {[...Array(review.rating)].map((_, j) => (
-                        <Star key={j} size={15} className="fill-brand-accent text-brand-accent" />
-                      ))}
-                    </div>
-
-                    <p className="text-gray-600 leading-relaxed text-[15px] mb-7">
-                      &ldquo;{review.text}&rdquo;
-                    </p>
-
-                    <div className="flex items-center justify-between border-t border-gray-100 pt-5">
-                      <div>
-                        <div className="font-bold text-brand-dark">{review.name}</div>
-                        <div className="text-gray-400 text-xs flex items-center gap-1 mt-0.5">
-                          <MapPin size={11} /> {review.location}
-                        </div>
-                      </div>
-                      <span className="text-xs text-brand-accent font-semibold bg-brand-accent/8 border border-brand-accent/15 px-3 py-1 rounded-full">
-                        {review.project}
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </ScrollReveal>
-            ))}
-          </div>
-
-          <ScrollReveal delay={300} direction="up">
-            <div className="text-center mt-10">
-              <a href="#" className="inline-flex items-center gap-2 text-gray-400 hover:text-brand-accent text-sm transition-colors group">
-                Read all Google Reviews
-                <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
-              </a>
+          <ScrollReveal direction="up">
+            <div className="max-w-2xl mx-auto text-center bg-brand-cream rounded-2xl p-12 border border-brand-accent/15">
+              <div className="w-16 h-16 rounded-2xl bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center mx-auto mb-6">
+                <Star size={28} className="text-brand-accent" />
+              </div>
+              <h3 className="font-display text-2xl font-bold text-brand-dark mb-3">
+                Verified Reviews Will Appear Here
+              </h3>
+              <p className="text-gray-500 leading-relaxed mb-6">
+                This section will display verified Google reviews once the Google Business Profile is connected. Real customer testimonials will be automatically pulled and displayed here.
+              </p>
+              <div className="inline-flex items-center gap-2 bg-brand-accent/8 border border-brand-accent/20 text-brand-accent text-sm font-semibold px-4 py-2 rounded-full">
+                <CheckCircle size={14} />
+                Connect Google Business Profile to activate
+              </div>
             </div>
           </ScrollReveal>
         </div>
